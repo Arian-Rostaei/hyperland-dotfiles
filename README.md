@@ -4,6 +4,10 @@
 
 A purple-and-dark Hyprland rice using the Catppuccin Mocha palette, with English + Persian keyboard layouts.
 
+![پیش‌نمایش](assets/preview.jpg)
+
+> این تصویر یک نمای طراحی‌شده (ماکاپ) با رنگ‌ها و چیدمان همین کانفیگ است، نه اسکرین‌شات واقعی؛ آیکون‌های نوار در نسخهٔ واقعی از Nerd Font هستند.
+
 ## شامل چه چیزهایی است
 
 | برنامه | کار |
