@@ -20,8 +20,8 @@ A purple-and-dark Hyprland rice using the Catppuccin Mocha palette, with English
 ## نصب
 
 ```bash
-git clone https://github.com/Arian-Rostaei/hyprland-dotfiles.git
-cd hyprland-dotfiles
+git clone https://github.com/Arian-Rostaei/hyperland-dotfiles.git
+cd hyperland-dotfiles
 ./install.sh
 ```
 
